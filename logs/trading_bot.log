@@ -1,0 +1,14 @@
+2026-07-07 11:05:58 | DEBUG    | trading_bot | BasicBot initialized (demo/testnet=True)
+2026-07-07 11:05:58 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-07 11:05:59 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-2019): Margin is insufficient.
+2026-07-07 11:05:59 | ERROR    | trading_bot | Order failed: Order rejected by Binance: APIError(code=-2019): Margin is insufficient.
+2026-07-07 11:09:34 | DEBUG    | trading_bot | BasicBot initialized (demo/testnet=True)
+2026-07-07 11:09:34 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-07 11:09:34 | INFO     | trading_bot | Order response received: {'orderId': 19757897641, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ6aa019a4400d2e38086203', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783402774059}
+2026-07-07 11:10:10 | DEBUG    | trading_bot | BasicBot initialized (demo/testnet=True)
+2026-07-07 11:10:10 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+2026-07-07 11:10:11 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-4024): Limit price can't be lower than 59977.49.
+2026-07-07 11:10:11 | ERROR    | trading_bot | Order failed: Order rejected by Binance: APIError(code=-4024): Limit price can't be lower than 59977.49.
+2026-07-07 11:11:08 | DEBUG    | trading_bot | BasicBot initialized (demo/testnet=True)
+2026-07-07 11:11:08 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 62000.0, 'timeInForce': 'GTC'}
+2026-07-07 11:11:09 | INFO     | trading_bot | Order response received: {'orderId': 19758180675, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd13c296e728aed71d8ab9', 'price': '62000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783402868772}
